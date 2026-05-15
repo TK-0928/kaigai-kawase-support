@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>海外両替為替計算機 - サポート / Support</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.8;
+    }
+    header {
+      background: #2c7be5;
+      color: white;
+      padding: 24px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.4rem; font-weight: 700; }
+    header p { font-size: 0.9rem; opacity: 0.85; margin-top: 4px; }
+    .lang-switch {
+      text-align: center;
+      padding: 14px;
+      background: #fff;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .lang-switch button {
+      margin: 0 6px;
+      padding: 6px 18px;
+      border: 1px solid #2c7be5;
+      border-radius: 20px;
+      background: white;
+      color: #2c7be5;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .lang-switch button.active {
+      background: #2c7be5;
+      color: white;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #2c7be5;
+      color: #1a1a1a;
+    }
+    p { margin-bottom: 12px; font-size: 0.97rem; }
+    a { color: #2c7be5; }
+    .updated {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 24px;
+    }
+    .section { display: none; }
+    .section.active { display: block; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.8rem;
+      color: #aaa;
+      border-top: 1px solid #e8e8e8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>海外両替為替計算機</h1>
+  <p>サポート &amp; プライバシーポリシー</p>
+</header>
+
+<div class="lang-switch">
+  <button class="active" onclick="switchLang('ja')">日本語</button>
+  <button onclick="switchLang('en')">English</button>
+</div>
+
+<!-- 日本語 -->
+<div id="ja" class="section active">
+  <div class="container">
+    <p class="updated">最終更新日：2026年4月8日</p>
+
+    <h2>アプリについて</h2>
+    <p>「海外両替為替計算機」は、海外旅行・出張時に便利な両替・為替レート計算アプリです。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>ご質問・ご要望はメールにてご連絡ください。</p>
+    <p><strong>メール：</strong> <a href="mailto:nocoding.kintore@gmail.com">nocoding.kintore@gmail.com</a></p>
+
+    <h2>1. 収集する情報</h2>
+    <p>本アプリは、ユーザー登録やログイン機能を持たず、氏名・メールアドレス・電話番号などの個人情報を収集しません。</p>
+    <p>本アプリがデバイスに保存する情報は以下のみです：</p>
+    <p>・最後に取得した為替レートおよびその更新日時<br>
+       ・ユーザーが選択した通貨<br>
+       ・割引率・チップ率・割り勘人数の設定値</p>
+    <p>これらはアプリの機能提供のみを目的としてデバイス内に保存され、外部に送信されることはありません。</p>
+
+    <h2>2. 広告について</h2>
+    <p>本アプリはGoogle AdMob（Google LLC）による広告を表示します。AdMobは広告配信のために、デバイスの広告識別子（IDFA）などの情報を収集することがあります。</p>
+    <p>AdMobのプライバシーポリシー：<a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+
+    <h2>3. 為替レートの取得</h2>
+    <p>「最新レートを取得」ボタンをタップした場合、外部API（open.er-api.com）に接続して為替レートを取得します。この通信においてユーザーの個人情報は送信されません。</p>
+
+    <h2>4. 第三者への情報提供</h2>
+    <p>本アプリは、ユーザーの個人情報を第三者に販売・提供・開示することはありません。</p>
+
+    <h2>5. お子様のプライバシー</h2>
+    <p>本アプリは13歳未満のお子様から意図的に個人情報を収集しません。</p>
+
+    <h2>6. プライバシーポリシーの変更</h2>
+    <p>本プライバシーポリシーは必要に応じて更新することがあります。変更があった場合は、このページに最新版を掲載します。</p>
+  </div>
+</div>
+
+<!-- English -->
+<div id="en" class="section">
+  <div class="container">
+    <p class="updated">Last updated: April 8, 2026</p>
+
+    <h2>About the App</h2>
+    <p>"Currency Exchange Calculator" is a handy app for calculating exchange rates and currency conversions when traveling or on business trips abroad.</p>
+
+    <h2>Contact</h2>
+    <p>For questions or feedback, please contact us by email.</p>
+    <p><strong>Email:</strong> <a href="mailto:nocoding.kintore@gmail.com">nocoding.kintore@gmail.com</a></p>
+
+    <h2>1. Information We Collect</h2>
+    <p>This app does not require user registration or login, and does not collect personal information such as names, email addresses, or phone numbers.</p>
+    <p>The only information stored on your device is:</p>
+    <p>· The last retrieved exchange rate and its update time<br>
+       · Your selected currencies<br>
+       · Discount rate, tip rate, and split-bill settings</p>
+    <p>This information is stored solely to provide app functionality and is never transmitted externally.</p>
+
+    <h2>2. Advertising</h2>
+    <p>This app displays advertisements via Google AdMob (Google LLC). AdMob may collect information such as your device's advertising identifier (IDFA) for ad delivery purposes.</p>
+    <p>AdMob Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+
+    <h2>3. Exchange Rate Retrieval</h2>
+    <p>When you tap "Get Latest Rates," the app connects to an external API (open.er-api.com) to retrieve exchange rates. No personal information is transmitted during this process.</p>
+
+    <h2>4. Sharing with Third Parties</h2>
+    <p>This app does not sell, provide, or disclose users' personal information to third parties.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>This app does not intentionally collect personal information from children under the age of 13.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>This privacy policy may be updated as needed. Any changes will be posted on this page.</p>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Tokiharu Kitaoka
+</footer>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-switch button').forEach(el => el.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
